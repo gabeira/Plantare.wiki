@@ -4,7 +4,7 @@ Vamos descrever aqui nossas regras e sugestões para o projeto.
 
 * https://mapstyle.withgoogle.com
 * https://developers.google.com/maps/documentation/android-api/utility/marker-clustering
-
+* https://developer.android.com/studio/intro/keyboard-shortcuts.html
 
 Usaremos o Git com Branch Per Feature
 
