@@ -2,10 +2,10 @@ Welcome to the Plantare wiki!
 
 Vamos descrever aqui nossas regras e sugestões para o projeto.
 
-* -
-* -https://mapstyle.withgoogle.com/
+* https://mapstyle.withgoogle.com
+* https://developers.google.com/maps/documentation/android-api/utility/marker-clustering
 
 
 Usaremos o Git com Branch Per Feature
 
-* -http://dymitruk.com/blog/2012/02/05/branch-per-feature/
+* http://dymitruk.com/blog/2012/02/05/branch-per-feature/
