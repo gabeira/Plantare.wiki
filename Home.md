@@ -10,4 +10,4 @@ Usaremos o Git com Branch Per Feature
 
 * http://dymitruk.com/blog/2012/02/05/branch-per-feature/
 
-Após o "push" do código para o repositório, o mesmo deve ser aprovado no mínimo por 2 colaboradores.
+Após o "push" do seu código para o repositório, o mesmo deve ser aprovado no mínimo por 2 colaboradores.
