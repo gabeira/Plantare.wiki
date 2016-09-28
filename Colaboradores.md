@@ -1,6 +1,6 @@
-# Pessoas Envolvidas no Projeto:
+### Pessoas Envolvidas no Projeto:
 
-*[Gabriel Bernardo Pereira](https://github.com/gabeira)
+[**Gabriel Bernardo Pereira**](https://github.com/gabeira)
 
 gabeira@gmail.com
 
@@ -12,7 +12,7 @@ Quero contribuir com desenvolvimento, UX, design e gestão para aprimorar meus c
 
 
 
-*[<Nome>](<github user>)
+[**<Nome>**](<github user>)
 
 <email> 
 
