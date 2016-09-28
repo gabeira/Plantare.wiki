@@ -23,7 +23,7 @@ Profissional de TI com 10 anos de experiência, percorrendo os segmentos: Desenv
 Quero contribuir com desenvolvimento, back-end e trabalhar com time remoto aumentando meus skills.
 
 
-Marcelo Bentes Itapirema[@Itapirema](https://github.com/Itapirema)
+**Marcelo Bentes Itapirema**[@Itapirema](https://github.com/Itapirema)
 
 marcelo.itapirema@gmail.com
 
