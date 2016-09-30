@@ -27,10 +27,15 @@ Muda para o Branch especificado, neste caso o master
 Cria e ja muda para um novo Branch, neste caso com o usuario do Gabriel criando o Branch gabeira/exemplo
 `git checkout -b gabeira/exemplo`
 
-Adiciona todos os arquivos para serem enviados ao repositorio
+##Dicas para um bom Pull Request 
+
+Verifica o arquivo que você modificadou
+`git status`
+
+Adiciona todos os arquivos para serem enviados ao repositório
 `git add .`
 
-Envia os arquivos para o repositorio local, Commit
+Envia os arquivos para o repositório local, Commit (defina exatamente o que voce fez) 
 `git commit -m "Mensagem descrevendo o que foi feito ou alterado"`
 
 Envia os commits realizados para o servidor do github no Branch gabeira/exemplo
