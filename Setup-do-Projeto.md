@@ -9,7 +9,6 @@ http://stackoverflow.com/questions/29878593/android-studio-using-google-maps-api
 2- Copy the generated link and send to Gabriel (gabeira@gmail.com)
 
 
-
 ### Comandos Git mais utilizados:
 
 Baixa o código do repositorio
@@ -27,9 +26,9 @@ Muda para o Branch especificado, neste caso o master
 Cria e ja muda para um novo Branch, neste caso com o usuario do Gabriel criando o Branch gabeira/exemplo
 `git checkout -b gabeira/exemplo`
 
-##Dicas para um bom Pull Request 
+### Dicas para um bom Pull Request 
 
-Verifica o arquivo que você modificadou
+Verifica o arquivo que você modificou
 `git status`
 
 Adiciona todos os arquivos para serem enviados ao repositório
